@@ -22,6 +22,7 @@ export const siteProfile = {
   image: "/dhenschel.jpg?v=profile-2026",
   imageAlt: "Profilbild von D. Henschel",
   github: "https://github.com/dhenschel",
+  supportUrl: "https://buymeacoffee.com/dhenschel",
   contactEmail: "danielhenschel04@gmail.com",
 } as const;
 
@@ -51,3 +52,4 @@ export const websiteStructuredData = {
   inLanguage: siteMetadata.language,
   publisher: { "@id": schemaIds.person },
 };
+

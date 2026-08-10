@@ -325,23 +325,40 @@ const structuredData = {
   </main>
 
   <footer class="console-bottombar">
-    <button
-      class="contact-button"
-      type="button"
-      data-contact-open
-      aria-label="Kontaktformular öffnen"
-      data-i18n-aria="controls.openContact"
-      title="Kontakt"
-      data-i18n-title="common.contact"
-    >
-      <span>
-        <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
-          <path
-            d="M3 5h18v14H3V5Zm2 2v.3l7 5.25 7-5.25V7H5Zm14 10V9.8l-7 5.25L5 9.8V17h14Z"
-          ></path>
-        </svg>
-      </span>
-    </button>
+    <div class="console-bottombar__primary">
+      <button
+        class="contact-button"
+        type="button"
+        data-contact-open
+        aria-label="Kontaktformular öffnen"
+        data-i18n-aria="controls.openContact"
+        title="Kontakt"
+        data-i18n-title="common.contact"
+      >
+        <span>
+          <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+            <path
+              d="M3 5h18v14H3V5Zm2 2v.3l7 5.25 7-5.25V7H5Zm14 10V9.8l-7 5.25L5 9.8V17h14Z"
+            ></path>
+          </svg>
+        </span>
+      </button>
+
+      <a
+        class="support-button"
+        href={siteProfile.supportUrl}
+        target="_blank"
+        rel="noreferrer"
+        aria-label="Projekt über Buy Me a Coffee unterstützen"
+        data-i18n-aria="controls.openSupport"
+      >
+        <span class="support-button__icon" aria-hidden="true">☕</span>
+        <span class="support-button__copy">
+          <strong data-i18n="common.support">Unterstützen</strong>
+          <small>Buy Me a Coffee ↗</small>
+        </span>
+      </a>
+    </div>
 
     <nav aria-label="Rechtliches" data-i18n-aria="common.legal">
       <a href="/impressum/" data-i18n="common.imprint">Impressum</a>
@@ -696,3 +713,4 @@ const structuredData = {
     window.setInterval(updateConsoleTime, 60_000);
   </script>
 </BaseLayout>
+

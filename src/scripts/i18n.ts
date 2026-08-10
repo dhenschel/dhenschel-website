@@ -26,6 +26,7 @@ const de: Record<string, string> = {
   "common.imprint": "Impressum",
   "common.privacy": "Datenschutz",
   "common.contact": "Kontakt",
+  "common.support": "Unterstützen",
   "common.home": "Startseite",
   "language.label": "Sprache auswählen",
   "language.current": "Aktuelle Sprache: {{language}}",
@@ -159,6 +160,7 @@ const de: Record<string, string> = {
   "music.track.signal.description":
     "Die ursprüngliche prozedurale Klangwelt mit langsam wandernden Einzeltönen.",
   "controls.openContact": "Kontaktformular öffnen",
+  "controls.openSupport": "Projekt über Buy Me a Coffee unterstützen",
   "controls.soundOn": "Sound an",
   "controls.soundOff": "Sound aus",
   "controls.enableSound": "Sound einschalten",
@@ -258,6 +260,7 @@ const en: Record<string, string> = {
   "common.imprint": "Legal Notice",
   "common.privacy": "Privacy",
   "common.contact": "Contact",
+  "common.support": "Support",
   "common.home": "Home",
   "language.label": "Select language",
   "language.current": "Current language: {{language}}",
@@ -390,6 +393,7 @@ const en: Record<string, string> = {
   "music.track.signal.description":
     "The original procedural soundscape with slowly wandering single notes.",
   "controls.openContact": "Open contact form",
+  "controls.openSupport": "Support this project via Buy Me a Coffee",
   "controls.soundOn": "Sound on",
   "controls.soundOff": "Sound off",
   "controls.enableSound": "Enable sound",
@@ -486,6 +490,7 @@ const fr: Record<string, string> = {
   "common.imprint": "Mentions légales",
   "common.privacy": "Confidentialité",
   "common.contact": "Contact",
+  "common.support": "Soutenir",
   "language.label": "Choisir la langue",
   "language.current": "Langue actuelle : {{language}}",
   "startup.skip": "Passer",
@@ -616,6 +621,7 @@ const fr: Record<string, string> = {
   "music.track.signal.description":
     "L’univers sonore procédural d’origine avec des notes isolées qui se déplacent lentement.",
   "controls.openContact": "Ouvrir le formulaire de contact",
+  "controls.openSupport": "Soutenir ce projet via Buy Me a Coffee",
   "controls.soundOn": "Son activé",
   "controls.soundOff": "Son coupé",
   "controls.enableSound": "Activer le son",
@@ -717,6 +723,7 @@ const es: Record<string, string> = {
   "common.imprint": "Aviso legal",
   "common.privacy": "Privacidad",
   "common.contact": "Contacto",
+  "common.support": "Apoyar",
   "language.label": "Seleccionar idioma",
   "language.current": "Idioma actual: {{language}}",
   "startup.skip": "Omitir",
@@ -847,6 +854,7 @@ const es: Record<string, string> = {
   "music.track.signal.description":
     "El paisaje sonoro procedural original con notas individuales que se mueven lentamente.",
   "controls.openContact": "Abrir formulario de contacto",
+  "controls.openSupport": "Apoyar este proyecto mediante Buy Me a Coffee",
   "controls.soundOn": "Sonido activado",
   "controls.soundOff": "Sonido desactivado",
   "controls.enableSound": "Activar sonido",
@@ -1105,3 +1113,4 @@ export const getLaunchTips = () =>
   Array.from({ length: 26 }, (_, index) =>
     t(`launch.tip.${String(index + 1).padStart(2, "0")}`),
   );
+
